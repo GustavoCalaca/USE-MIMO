@@ -1,0 +1,44 @@
+body { 
+    background: #d2d2c1 url("imagens/fundo.png"); /* Define a cor de fundo (#d2d2c1) e adiciona uma imagem de fundo */
+    font: 35px Arial, helvetica, sans-serif; /* Define a fonte padrão do corpo do site */
+}
+
+#principal img {
+    width: 100%; /* Faz a imagem ocupar toda a largura do elemento pai */
+    height: auto; /* Mantém a proporção da imagem ao ajustar a largura */
+    max-height: 480px; /* Define uma altura máxima para a imagem */
+    display: block; /* Remove espaços extras ao redor da imagem */
+}
+
+#menu {
+    background: #f7d2e8; /* Define a cor de fundo do menu */
+    padding: 20px; /* Adiciona espaçamento interno ao menu */
+}
+
+#conteudo {
+    background: #f9f9eb; /* Define a cor de fundo da área de conteúdo */
+    padding: 580px; /* Adiciona espaçamento interno ao conteúdo */
+    text-align: center; /* Alinha o texto ao lado esquerdo */
+}
+
+
+a {
+    color: #4b566a; /* Define a cor dos links */
+    text-decoration: none; /* Remove o sublinhado dos links */
+    font-weight: bold; /* Deixa o texto dos links em negrito */
+    padding: 20px; /* Adiciona espaçamento interno ao redor dos links */
+}
+
+h1 {
+    color: #b21063; /* Define a cor do texto dos títulos <h1> */
+    font-size: 1.2em; /* Define o tamanho da fonte dos títulos <h1> */
+}
+
+.img-peças { 
+    border: 10px solid #af1793; /* Adiciona uma borda sólida de 10px de largura e cor cinza claro */
+}
+
+.centralizar {
+    text-align: center; /* Centraliza o texto dentro do elemento */
+    color   : #f3f4f7; /* Define a cor do texto */
+}
